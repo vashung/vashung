@@ -1,4 +1,4 @@
-## Hi there 👋,  I am Vashung Muilung 
+## Hi there 👋,  I am Vashung
 Software Engineer specializing in Java and Spring Boot, with a strong foundation in scalable systems, clean code, and performance optimization.  
 <!--
 **vashung/vashung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
